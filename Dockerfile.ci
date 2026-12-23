@@ -1,4 +1,4 @@
-FROM myrotvorets/node:latest@sha256:01bda71fde47e002f0a224f36de591ceee3d4bc5eddd9a2089186fe322b104d3
+FROM myrotvorets/node:latest@sha256:8eee3395e74c986bcef7f4570b6af98cc3f2f30208c8d766de42ce09a96f356f
 USER root
 WORKDIR /srv/service
 RUN chown nobody:nobody /srv/service
