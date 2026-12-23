@@ -13,7 +13,7 @@ COPY --chown=nobody:nobody ./src ./src
 RUN npm run build -- --declaration false --removeComments true --sourceMap false
 RUN npm prune --omit=dev
 
-FROM myrotvorets/node-min@sha256:c3f30c464dba73a69c1d53e619b194bf2d0b9a28469adc555def27b5f389524f
+FROM myrotvorets/node-min@sha256:5a06aa810f6b7415ddafa4f2a26b412e17e9798633ab9c04ff732c51625a83e9
 USER root
 WORKDIR /srv/service
 RUN chown nobody:nobody /srv/service
